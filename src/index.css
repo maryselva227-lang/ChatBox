@@ -1,0 +1,141 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* ================= APP BACKGROUND ================= */
+.app {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b); /* Dark gradient */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ================= CHAT BOX ================= */
+.chat-box {
+  width: 500px;
+  height: 600px;
+  background: #020617;  /* Dark background */
+  border-radius: 18px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column; /* IMPORTANT for input at bottom */
+  overflow: hidden;
+}
+
+/* ================= MESSAGES AREA ================= */
+.chat-messages {
+  flex: 1;            /* take all remaining space */
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ================= MESSAGE ROW ================= */
+.chat-message {
+  display: flex;
+  align-items: flex-end;
+}
+
+/* ALIGNMENT */
+.chat-message.user {
+  justify-content: flex-end;
+}
+
+.chat-message.AI {
+  justify-content: flex-start;
+}
+
+/* ================= CHAT BUBBLES ================= */
+.chat-bubble {
+  max-width: 70%;
+  padding: 10px 14px;
+  font-size: 14px;
+  line-height: 1.4;
+  border-radius: 14px;
+  word-wrap: break-word;
+}
+
+/* USER MESSAGE */
+.chat-message.user .chat-bubble {
+  background: #2563eb; /* Trending blue */
+  color: white;
+  border-bottom-right-radius: 4px;
+  margin-right: 8px;
+}
+
+/* AI MESSAGE */
+.chat-message.AI .chat-bubble {
+  background: #1e293b; /* Dark grey */
+  color: #e5e7eb;
+  border-bottom-left-radius: 4px;
+  margin-left: 8px;
+}
+
+/* ================= AVATAR ================= */
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+/* ================= INPUT AREA ================= */
+.chat-input {
+  display: flex;
+  gap: 10px;
+  padding: 12px;
+  background: #020617;
+  border-top: 1px solid #1e293b;
+}
+
+/* INPUT FIELD */
+.chat-input input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+  outline: none;
+  background: #0f172a;
+  color: #e5e7eb;
+  font-size: 14px;
+}
+
+/* SEND BUTTON */
+.chat-input button {
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.chat-input button:hover {
+  background: #1d4ed8;
+}
+
+/* ================= SCROLLBAR ================= */
+.chat-messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-messages::-webkit-scrollbar-track {
+  background: #020617;
+}
+
+.chat-messages::-webkit-scrollbar-thumb {
+  background: #2563eb;
+  border-radius: 3px;
+}
+.chat-box{
+  overflow-y: auto;
+}
